@@ -1,0 +1,18 @@
+# Generated artifacts
+output/
+.tmp/
+.pytest_cache/
+
+# Real source archives and corpora
+data/*.zip
+konteks/*/
+
+# Python
+.venv/
+__pycache__/
+*.pyc
+
+# Local tooling
+node_modules/
+Thumbs.db
+desktop.ini

@@ -1,0 +1,45 @@
+# Profil administratif DRB - Sample project: digital intake form
+proyek_id: sample
+nama_aplikasi: Digital Intake Form
+nama_instansi: government statistical office
+unit_kerja: Office Kabupaten Sample City
+tahun: 2026
+
+dokumen:
+  jenis: Dokumen Rancang Bangun
+  nomor: 001/DRB-survey form/BS-BAUBAU/2026
+  versi: "1.0"
+  status: FINAL
+
+tim_penyusun:
+  - nama: Agung Trimahmudi
+    jabatan: Magang / Penyusun Teknis
+    peran: Penyusun
+  - nama: "(PERLU ISI: nama mentor)"
+    jabatan: "(PERLU ISI: mis. Kepala Office Kabupaten Sample City)"
+    peran: Pengesah
+
+kota: Sample City
+tanggal_pengesahan: "[tanggal tanda tangan]"
+
+logo_path: konteks/sample/assets/office-logo.png
+
+# Struktur bab DIKONDISIKAN per proyek (template 8 bab hanya untuk sistem rumit).
+# survey form = aplikasi kecil -> 5 bab. Muatan Pasal 9 tetap lengkap.
+struktur:
+  - romawi: I
+    judul: PENDAHULUAN
+  - romawi: II
+    judul: GAMBARAN UMUM DAN ARSITEKTUR SISTEM
+  - romawi: III
+    judul: ANALISIS KEBUTUHAN DAN PERANCANGAN SISTEM
+  - romawi: IV
+    judul: RANCANG BANGUN DATA
+  - romawi: V
+    judul: PENUTUP
+
+gaya:
+  font: Times New Roman
+  ukuran_font: 12
+  spasi: 1.5
+  margin_cm: {kiri: 4, atas: 3, kanan: 3, bawah: 3}
